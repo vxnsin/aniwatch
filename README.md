@@ -16,19 +16,19 @@
 
 [![supports warden](https://raw.githubusercontent.com/vxnsin/warden/main/assets/supports-warden.svg)](https://github.com/vxnsin/warden)
 
-Watch anime together, right inside a Discord voice channel. aniwatch is a **Discord Activity**: whoever launches it becomes the host, everyone else watches in sync, queues up episodes and chats along. Episodes come from aniworld.to.
+Watch anime together, right inside a Discord voice channel. aniwatch is a Discord Activity: whoever launches it becomes the host, everyone else watches in sync, queues up episodes and chats along. Episodes come from aniworld.to.
 
 <p align="center"><img src=".github/screenshot.jpg" width="800" alt="aniwatch: player on the left, search with aniworld profile on the right"></p>
 
 ## Features
 
-- **Host role:** Whoever opens the Activity first is the host and controls playback: start an episode, pause, seek, language, hoster, next episode. The host can hand the role over or turn on "everyone can control". If the host briefly reloads, the role stays reserved for them for 25 seconds.
-- **Everyone in sync:** The server keeps the clock. Each client evens out small drift by adjusting playback speed and jumps on larger gaps. Late joiners land at the right spot straight away.
-- **Queue:** Anyone can queue episodes or whole seasons and remove their own entries. When the queue is empty, autoplay continues with the next episode, even across seasons.
-- **Search with autocomplete** as you type, or just paste an aniworld link.
-- **AniWorld profile per person**, optional: recently watched, watchlist and subscriptions as quick picks, watched episodes get a checkmark.
-- **Fullscreen** with a control bar that slides in and out. If Discord doesn't allow real fullscreen, the player fills the whole Activity window.
-- **Loading indicator**, automatic **hoster switching** when a stream won't play, and muted autostart with an "unmute" button when the browser blocks sound without a click.
+- Host role: Whoever opens the Activity first is the host and controls playback: start an episode, pause, seek, language, hoster, next episode. The host can hand the role over or turn on "everyone can control". If the host briefly reloads, the role stays reserved for them for 25 seconds.
+- Everyone in sync: The server keeps the clock. Each client evens out small drift by adjusting playback speed and jumps on larger gaps. Late joiners land at the right spot straight away.
+- Queue: Anyone can queue episodes or whole seasons and remove their own entries. When the queue is empty, autoplay continues with the next episode, even across seasons.
+- Search with autocomplete as you type, or just paste an aniworld link.
+- AniWorld profile per person, optional: recently watched, watchlist and subscriptions as quick picks, watched episodes get a checkmark.
+- Fullscreen with a control bar that slides in and out. If Discord doesn't allow real fullscreen, the player fills the whole Activity window.
+- Loading indicator, automatic hoster switching when a stream won't play, and muted autostart with an "unmute" button when the browser blocks sound without a click.
 - Discord avatars of everyone present in the top bar, the host with a crown. Rich Presence shows "watching Solo Leveling · S1E01".
 - In-room chat. Room, queue and progress survive a server restart (SQLite).
 
